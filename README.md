@@ -30,6 +30,20 @@ Pilih menu 6 (Muat data contoh) untuk mengisi 5 dokter, 8 pasien, dan 10 konsult
   akan menunjuk memori yang sudah dibebaskan.
 - Tinggi pohon dihitung dalam edge, sesuai slide: daun = 0, pohon kosong = -1.
 
+## Desain
+
+### Struct
+
+![Desain struct](desain/1_Desain_Struct.png)
+
+### Multi Linked List
+
+![Desain Multi Linked List](desain/2_Desain_MLL.png)
+
+### Binary Search Tree
+
+![Desain Binary Search Tree](desain/3_Desain_BST.png)
+
 ## File
 
 | File | Isi |
