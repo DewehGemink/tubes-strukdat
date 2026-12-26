@@ -8,8 +8,8 @@ Topik 12, model MLL-02 (list relasi terpisah) dan Binary Search Tree.
 
 ## Menjalankan program
 
-    g++ -std=c++11 *.cpp -o tubes.exe
-    .\tubes.exe
+    g++ main.cpp menu.cpp klinik.cpp konsultasi.cpp dokter.cpp pasien.cpp bst.cpp util.cpp -o tubes
+    .\tubes
 
 Di Code::Blocks: buat Console Application kosong, lalu tambahkan semua file `.h` dan `.cpp`.
 Pilih menu 6 (Muat data contoh) untuk mengisi 5 dokter, 8 pasien, dan 10 konsultasi.
