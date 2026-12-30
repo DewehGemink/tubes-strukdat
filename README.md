@@ -1,8 +1,12 @@
-# tubes-strukdat
-IPEKA EMPAT 
-
-
 # Tugas Besar Struktur Data: Konsultasi Dokter dan Pasien
+
+Kelas IF-05-04, Topik 12
+
+| Nama | NIM |
+|---|---|
+| I Made Diksatya Wilwadarma | 108072500069 |
+| Razan Mahardhika | 108072500084 |
+| Ilman Baruna | 108072500147 |
 
 Topik 12, model MLL-02 (list relasi terpisah) dan Binary Search Tree.
 
