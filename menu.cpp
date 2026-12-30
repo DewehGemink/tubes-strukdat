@@ -55,18 +55,21 @@ void formDaftarKonsultasi(ListDokter LD, ListKonsultasi &LK, adrNode root) {
         } else {
             cout << "Pasien    : " << n->info.pasien->info.nama << endl;
             tanggal = bacaTanggal("Tanggal");
-            keluhan = bacaTeks("Keluhan   : ");
-            biaya = bacaInt("Biaya (Rp): ", 0, 10000000);
-            kode = daftarKonsultasi(LK, d, n->info.pasien, tanggal, keluhan, biaya);
-            cout << pesanDaftar(kode) << endl;
-            if (kode == 0) {
-                cout << "Nomor antrean: " << LK.last->info.noAntrean << " ("
-                     << namaHari(hariDariTanggal(tanggal)) << ", " << formatTanggal(tanggal)
-                     << ")" << endl;
-            } else if (kode == 3) {
+            if (!d->info.praktik[hariDariTanggal(tanggal) - 1]) {
+                cout << pesanDaftar(3) << endl;
                 cout << formatTanggal(tanggal) << " adalah hari "
                      << namaHari(hariDariTanggal(tanggal)) << ", sedangkan "
                      << d->info.nama << " praktik: " << teksHariPraktik(d->info) << endl;
+            } else {
+                keluhan = bacaTeks("Keluhan   : ");
+                biaya = bacaInt("Biaya (Rp): ", 0, 10000000);
+                kode = daftarKonsultasi(LK, d, n->info.pasien, tanggal, keluhan, biaya);
+                cout << pesanDaftar(kode) << endl;
+                if (kode == 0) {
+                    cout << "Nomor antrean: " << LK.last->info.noAntrean << " ("
+                         << namaHari(hariDariTanggal(tanggal)) << ", " << formatTanggal(tanggal)
+                         << ")" << endl;
+                }
             }
         }
     }
